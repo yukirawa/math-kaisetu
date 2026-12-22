@@ -1,36 +1,69 @@
-<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8">
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>数列｜數學解説工房</title>
-<meta name="description" content="高校数学を動画と教材で解説する數學解説工房の教材サイト。数列">
+<meta name="description" content="公式を丸暗記する前に、なぜそうなるのかを図とアニメーションで確かめる数学解説チャンネルの教材サイト。数列">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
- onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}]})"></script>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;background:#f7f5ef;color:#1c2430;line-height:1.8}
-header{background:#16283f;color:#fff;padding:20px 16px}header .brand{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:26px;letter-spacing:.12em}
-header a{color:#fff;text-decoration:none}nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:14px}nav a{color:#cfe0f2}
-main{max-width:860px;margin:0 auto;padding:20px 16px 48px}h1{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:30px;border-bottom:3px solid #b98a2f;padding-bottom:8px}
-h2{margin-top:36px;border-left:5px solid #b98a2f;padding-left:10px;font-size:21px}
-.card{background:#fff;border:1px solid #e3ddcf;border-radius:12px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 4px rgba(0,0,0,.05)}
-a{color:#155a9c}.btn{display:inline-block;background:#c0392b;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:bold}
-table{border-collapse:collapse;width:100%;background:#fff}th,td{border:1px solid #d8d2c2;padding:8px;text-align:center}
-details{background:#fff;border:1px solid #e3ddcf;border-radius:10px;padding:12px 16px;margin:12px 0}summary{cursor:pointer;font-weight:bold}
-footer{background:#16283f;color:#cfe0f2;padding:20px 16px;font-size:13px;text-align:center}
-.note{background:#fff7e0;border:1px solid #ecd28a;border-radius:10px;padding:12px 16px}
-@media print{header,footer,nav{display:none}body{background:#fff}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:#17202b;line-height:1.85;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;
+background-color:#fbfcf7;background-image:linear-gradient(rgba(70,130,190,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(70,130,190,.14) 1px,transparent 1px);background-size:24px 24px}
+a{color:#0b5cad}
+.wrap{max-width:920px;margin:0 auto;padding:16px 16px 56px}
+.topbar{background:#fff;border:1px solid #dbe4ee;border-radius:20px;padding:16px 18px 14px;box-shadow:0 6px 24px rgba(30,60,100,.08);margin-top:8px}
+.toprow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;font-size:24px;font-weight:700;letter-spacing:.08em;color:#17202b;text-decoration:none;white-space:nowrap}
+.brand .blue{color:#0b6fd6}
+.yt{background:#e62117;color:#fff;text-decoration:none;font-weight:700;padding:9px 18px;border-radius:999px;font-size:14px;white-space:nowrap;box-shadow:0 3px 10px rgba(230,33,23,.3)}
+nav{display:flex;gap:8px;margin-top:14px;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;text-decoration:none;color:#33475e;background:#eef3f8;padding:7px 16px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap}
+nav a.active{background:#111;color:#fff}
+.hero{text-align:center;padding:52px 8px 30px}
+.hero h1{font-family:"Hiragino Mincho ProN","Noto Serif JP","Yu Mincho",serif;font-size:clamp(36px,11vw,64px);letter-spacing:.06em;margin:0;white-space:nowrap;line-height:1.25}
+.hero h1 .blue{color:#0b6fd6;text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.14em}
+.catch{font-size:clamp(19px,5.6vw,30px);font-weight:800;margin:22px 0 0;white-space:nowrap;letter-spacing:.02em}
+.lead{max-width:680px;margin:18px auto 0;color:#3c4c5e;font-size:16px;text-align:left}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn-blue{background:#0b6fd6;color:#fff;text-decoration:none;font-weight:700;padding:14px 30px;border-radius:999px;box-shadow:0 6px 18px rgba(11,111,214,.35)}
+.btn-white{background:#fff;color:#17202b;text-decoration:none;font-weight:700;padding:14px 30px;border-radius:999px;border:1px solid #cfdce9;box-shadow:0 4px 14px rgba(30,60,100,.08)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:680px;margin:36px auto 0}
+.stat{background:rgba(255,255,255,.92);border:1px solid #dbe4ee;border-radius:16px;padding:16px 6px;text-align:center}
+.stat b{display:block;font-size:30px;line-height:1.1;color:#0b5cad}
+.stat span{font-size:13px;color:#52667c;font-weight:600}
+main{margin-top:10px}
+.sheet{background:rgba(255,255,255,.94);border:1px solid #dbe4ee;border-radius:20px;padding:26px 24px 34px;box-shadow:0 6px 24px rgba(30,60,100,.07);overflow-wrap:break-word}
+main h1{font-family:"Hiragino Mincho ProN","Noto Serif JP",serif;font-size:clamp(26px,7vw,36px);margin:0 0 8px;line-height:1.4}
+main h1 .blue{color:#0b6fd6;text-decoration:underline;text-underline-offset:.14em}
+h2{margin:34px 0 10px;font-size:21px;border-left:6px solid #0b6fd6;padding-left:10px;line-height:1.5}
+.card{background:#fff;border:1px solid #dbe4ee;border-radius:16px;padding:16px 18px;margin:14px 0;box-shadow:0 3px 12px rgba(30,60,100,.06)}
+.card h2{margin-top:4px;border-left:none;padding-left:0}
+.btn{display:inline-block;background:#e62117;color:#fff;padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:700}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+table{border-collapse:collapse;min-width:560px;width:100%;background:#fff;font-size:14px}
+th,td{border:1px solid #cfdce9;padding:8px;text-align:center;white-space:nowrap}
+th{background:#eef3f8}
+details{background:#fff;border:1px solid #dbe4ee;border-radius:14px;padding:12px 16px;margin:12px 0}
+summary{cursor:pointer;font-weight:700}
+.note{background:#fff8dd;border:1px solid #ecd28a;border-radius:14px;padding:12px 16px}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:6px 0;-webkit-overflow-scrolling:touch}
+footer{text-align:center;color:#52667c;font-size:13px;padding:28px 16px 8px}
+@media(max-width:480px){.wrap{padding:10px 10px 44px}.sheet{padding:20px 16px 28px}.hero{padding:38px 2px 24px}.stat b{font-size:24px}.cta a{padding:13px 22px}}
+@media print{body{background:#fff}.topbar,footer,.cta{display:none}.sheet{border:none;box-shadow:none}}
 </style></head><body>
-<header><div class="brand"><a href="index.html">數學解説工房</a></div>
-<nav><a href="index.html">トップ</a><a href="trig.html">三角関数</a><a href="explog.html">指数・対数</a><a href="sequence.html">数列</a><a href="formulas.html">公式集</a><a href="problems.html">練習問題</a><a href="videos.html">動画一覧</a><a href="https://www.youtube.com/@math-kaisetu">YouTube</a></nav></header>
-<main>
-<h1>数列</h1>
+<div class="wrap">
+<header class="topbar"><div class="toprow"><a class="brand" href="index.html">數學<span class="blue">解説</span>工房</a><a class="yt" href="https://www.youtube.com/@math-kaisetu">▶ YouTube</a></div>
+<nav><a href="index.html">トップ</a><a href="trig.html">三角関数</a><a href="explog.html">指数・対数</a><a href="sequence.html" class=active>数列</a><a href="formulas.html">公式集</a><a href="problems.html">練習問題</a><a href="videos.html">動画一覧</a></nav></header>
+<main><div class="sheet"><h1>数列</h1>
 <h2>等差数列</h2>
 <p>初項 $a$、公差 $d$ の等差数列の一般項は</p>
 $$a_n=a+(n-1)d$$
 <p>第 $n$ 項までの和は</p>
 $$S_n=\frac{n}{2}\bigl(2a+(n-1)d\bigr)=\frac{n(a+a_n)}{2}$$
 <p class="note">1から100までの和は、逆向きに並べて $1+100=101$ のペアを50組作ると $101\times50=5050$。</p>
-<p><a href="https://youtu.be/9IDS_63JBKo">動画「等差数列入門・一般項と和」</a></p>
-</main>
-<footer>數學解説工房｜動画は <a href="https://www.youtube.com/@math-kaisetu" style="color:#fff">YouTube @math-kaisetu</a></footer>
-</body></html>
+<p><a href="https://youtu.be/9IDS_63JBKo">動画「等差数列入門・一般項と和」</a></p></div></main>
+<footer>數學解説工房｜動画は <a href="https://www.youtube.com/@math-kaisetu">YouTube @math-kaisetu</a></footer>
+</div></body></html>
